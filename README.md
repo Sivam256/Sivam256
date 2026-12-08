@@ -1,6 +1,6 @@
 # Hi, I'm Sivam Nachiappan.
 
-**Data analyst and AI freelancer.** I help small and mid-sized businesses turn messy data into clear dashboards and decisions, using Python, SQL, Power BI and LLMs.
+**Data analyst and AI freelancer.** Got a pile of data and a simple question like "so what's actually going on?" That's my favourite kind of problem. I use Python, SQL, Power BI and AI that can read text to turn messy data into dashboards and answers people actually use.
 
 ### What I can do for you
 - 📊 **Power BI dashboards** that answer your key business questions
@@ -18,5 +18,7 @@
 ### Tools
 Python · pandas · scikit-learn · SQL · Power BI · Excel · LLM APIs
 
-### Work with me
+### Say hi
+Have a data question that's been sitting on your to-do list? I'm happy to take a quick look.
+
 [LinkedIn](https://www.linkedin.com/in/sivamnachiappan/) · sivamn256@gmail.com
