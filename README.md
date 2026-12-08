@@ -1,4 +1,4 @@
-# Hi, I'm [Your Name] 👋
+# Hi, I'm Sivam Nachiappan.
 
 **Data analyst and AI freelancer.** I help small and mid-sized businesses turn messy data into clear dashboards and decisions, using Python, SQL, Power BI and LLMs.
 
