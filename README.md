@@ -13,7 +13,7 @@
 |---|---|
 | [Drug review sentiment analysis](https://github.com/Sivam256/drug-review-sentiment) | Compared 8 models (BERT, RoBERTa, GPT-2, LSTMs) on 215k patient reviews; 86% accuracy |
 | [Runner training-load planning with RL](https://github.com/Sivam256/runner-training-load-rl) | Q-learning, DQN and PPO to plan weekly training load for 74 runners |
-| [Coming soon] | Customer review insights dashboard (Power BI) |
+| [E-commerce review insights](https://github.com/Sivam256/review-insights-dashboard) | 99k marketplace reviews: late orders get 6.6x more bad reviews; Power BI dashboard |
 
 ### Tools
 Python · pandas · scikit-learn · SQL · Power BI · Excel · LLM APIs
