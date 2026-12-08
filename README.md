@@ -19,4 +19,4 @@
 Python · pandas · scikit-learn · SQL · Power BI · Excel · LLM APIs
 
 ### Work with me
-[LinkedIn](link) · [Upwork](link) · your.email@example.com
+[LinkedIn](https://www.linkedin.com/in/sivamnachiappan/) · sivamn256@gmail.com
