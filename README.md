@@ -11,8 +11,8 @@
 ### Featured projects
 | Project | What it shows |
 |---|---|
-| [Drug review analysis with LLMs](link) | Compared LLMs for predicting sentiment and ratings from patient reviews |
-| [Runner injury prediction](link) | Reinforcement learning model to flag injury risk from training data |
+| [Drug review sentiment analysis](https://github.com/Sivam256/drug-review-sentiment) | Compared 8 models (BERT, RoBERTa, GPT-2, LSTMs) on 215k patient reviews; 86% accuracy |
+| [Runner training-load planning with RL](https://github.com/Sivam256/runner-training-load-rl) | Q-learning, DQN and PPO to plan weekly training load for 74 runners |
 | [Coming soon] | Customer review insights dashboard (Power BI) |
 
 ### Tools
